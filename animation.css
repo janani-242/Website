@@ -1,0 +1,126 @@
+/* LOADER RING */
+
+.loader-ring{
+width:120px;
+height:120px;
+border:5px solid rgba(255,255,255,.1);
+border-top:5px solid #d4af37;
+border-radius:50%;
+margin:0 auto 30px;
+animation:spin 1.2s linear infinite;
+}
+
+/* PROGRESS BAR */
+
+@keyframes loadBar{
+0%{
+width:0;
+}
+100%{
+width:100%;
+}
+}
+
+/* SPIN */
+
+@keyframes spin{
+0%{
+transform:rotate(0deg);
+}
+100%{
+transform:rotate(360deg);
+}
+}
+
+/* GOLD GLOW */
+
+.brand-logo{
+animation:goldGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes goldGlow{
+from{
+text-shadow:
+0 0 10px #d4af37,
+0 0 20px #d4af37;
+}
+to{
+text-shadow:
+0 0 20px #d4af37,
+0 0 40px #d4af37,
+0 0 60px #d4af37;
+}
+}
+
+/* HERO ANIMATION */
+
+.hero h1{
+animation:slideDown 1s ease;
+}
+
+.hero p{
+animation:fadeIn 2s ease;
+}
+
+.hero button{
+animation:fadeUp 2.5s ease;
+}
+
+@keyframes slideDown{
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* FLOATING CARDS */
+
+.quote-card{
+animation:floatCard 5s ease-in-out infinite;
+}
+
+.category-card{
+animation:floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCard{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-10px);
+}
+100%{
+transform:translateY(0px);
+}
+}
+
+/* FOOTER */
+
+footer{
+animation:fadeIn 3s ease;
+}

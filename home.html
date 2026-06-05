@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LUNAVIA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins;
+background:radial-gradient(circle at top,#2b0000,#0a0000);
+color:#f5e6c8;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:fixed;
+top:0;
+width:100%;
+background:rgba(10,0,0,0.7);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #d4af37;
+z-index:10;
+}
+
+.logo{
+font-size:24px;
+font-weight:900;
+color:#d4af37;
+letter-spacing:4px;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+padding:0 8%;
+}
+
+.hero h1{
+font-size:4.2rem;
+color:#d4af37;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #d4af37;}
+to{text-shadow:0 0 40px #d4af37;}
+}
+
+.hero p{
+max-width:700px;
+font-size:18px;
+opacity:0.85;
+margin-top:10px;
+}
+
+/* CTA BUTTON */
+.btn{
+margin-top:25px;
+padding:14px 32px;
+border:none;
+border-radius:40px;
+background:linear-gradient(45deg,#d4af37,#b8860b);
+color:#1a0000;
+font-weight:900;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #d4af37;
+}
+
+/* FEATURE STRIP */
+.strip{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+padding:60px 8%;
+}
+
+.box{
+padding:20px 30px;
+border:1px solid rgba(212,175,55,0.3);
+border-radius:12px;
+background:rgba(212,175,55,0.05);
+transition:0.3s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #d4af37;
+}
+
+/* LUX BANNER */
+.banner{
+margin:60px 8%;
+padding:60px;
+border-radius:20px;
+background:linear-gradient(135deg,rgba(212,175,55,0.1),rgba(0,0,0,0.5));
+border:1px solid #d4af37;
+text-align:center;
+}
+
+.banner h2{
+color:#d4af37;
+font-size:2rem;
+}
+
+.banner p{
+opacity:0.8;
+}
+
+/* FLOAT LIGHT EFFECT */
+.light{
+position:absolute;
+width:120px;
+height:120px;
+background:#d4af37;
+filter:blur(120px);
+opacity:0.15;
+animation: move 6s infinite alternate;
+}
+
+@keyframes move{
+from{transform:translateY(0);}
+to{transform:translateY(80px);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">LUNAVIA</div>
+</div>
+
+<!-- soft gold lights -->
+<div class="light" style="top:20%;left:10%"></div>
+<div class="light" style="top:60%;left:70%"></div>
+
+<!-- HERO -->
+<section class="hero">
+<h1>Luxury Beyond Limits</h1>
+<p>
+Premium fashion, beauty, electronics & lifestyle collections
+crafted for elegance and class.
+</p>
+
+<button class="btn" onclick="goShop()">Explore Collection</button>
+</section>
+
+<!-- FEATURE STRIP -->
+<div class="strip">
+<div class="box">💎 Luxury Fashion</div>
+<div class="box">💄 Beauty Care</div>
+<div class="box">⌚ Premium Watches</div>
+<div class="box">🎁 Gift Collections</div>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+<h2>Experience Premium Shopping</h2>
+<p>Exclusive products, elegant design, and luxury lifestyle in one place.</p>
+</div>
+
+<script>
+function goShop(){
+window.location.href="shop.html";
+}
+</script>
+
+</body>
+</html>

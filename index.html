@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loading</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins;
+background:linear-gradient(135deg,#1a0000,#2b0a0a);
+color:#f5e6c8;
+overflow:hidden;
+}
+
+/* CENTER BOX */
+.loader{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+/* BRAND */
+.logo{
+font-size:4.5rem;
+font-weight:900;
+letter-spacing:8px;
+color:#d4af37;
+animation: glow 1.8s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #d4af37;}
+to{text-shadow:0 0 35px #d4af37;}
+}
+
+/* LOADING TEXT */
+.text{
+margin-top:15px;
+font-size:16px;
+letter-spacing:4px;
+opacity:0.8;
+}
+
+/* INITIALIZING */
+.init{
+margin-top:10px;
+font-size:14px;
+letter-spacing:2px;
+opacity:0.6;
+}
+
+/* SIMPLE LINE LOADER */
+.line{
+margin-top:25px;
+width:180px;
+height:2px;
+background:rgba(212,175,55,0.2);
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.line::after{
+content:'';
+position:absolute;
+width:50%;
+height:100%;
+background:#d4af37;
+animation: load 1.5s infinite;
+}
+
+@keyframes load{
+0%{left:-50%;}
+50%{left:25%;}
+100%{left:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="loader">
+  <div class="logo">LUNAVIA</div>
+  <div class="text">Luxury Experience</div>
+  <div class="init">Initializing...</div>
+
+  <div class="line"></div>
+</div>
+
+<script>
+setTimeout(()=>{
+window.location.href="home.html";
+},3000);
+</script>
+
+</body>
+</html>
